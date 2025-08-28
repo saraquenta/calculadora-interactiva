@@ -1,0 +1,49 @@
+
+body {
+    background: url('https://thumbs.dreamstime.com/b/fondo-de-pantalla-n%C3%BAmeros-dispersos-para-el-papel-tapiz-uso-en-segundo-plano-o-con-dise%C3%B1os-dise%C3%B1o-la-creaci%C3%B3n-contenido-166001346.jpg') no-repeat center center fixed;
+    background-size: cover;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.calculadora-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    background: rgba(255, 255, 255, 0.9); /* Transparencia para que se vea el fondo */
+    transition: transform 0.2s ease-in-out;
+}
+
+.calculadora-card:hover {
+    transform: translateY(-5px);
+}
+
+.titulo {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #0d6efd; 
+}
+
+.form-control, .form-select {
+    border-radius: 10px;
+    border: 1px solid #ced4da;
+    padding: 10px;
+}
+
+.btn-primary {
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    background: linear-gradient(135deg, #0d6efd, #0a58ca);
+    border: none;
+    transition: background 0.3s ease-in-out;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #0a58ca, #084298);
+}
+
+#result {
+    border-radius: 10px;
+    font-weight: 600;
+}
